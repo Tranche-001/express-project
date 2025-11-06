@@ -23,7 +23,7 @@ VALUES
 async function main() {
   console.log("seeding...");
   const client = new Client({
-    connectionString: process.env.DB_CONNECT_STRING_EXTERNAL,
+    connectionString: process.env.DB_CONNECT_STRING_LOCAL,
   });
   await client.connect();
   await client.query(SQL);
