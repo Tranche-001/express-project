@@ -4,6 +4,7 @@ import { fileURLToPath } from 'url';
 import path from 'path';
 import {newRouter} from "./routes/newRouter.js"
 import { indexRouter } from "./routes/indexRouter.js";
+import { loginRouter } from "./routes/loginRouter.js";
 dotenv.config();
 const PORT = process.env.PORT;
 
@@ -24,6 +25,8 @@ app.use(express.json());
 const assetsPath = path.join(__dirname, "public");
 app.use(express.static(assetsPath));
 
+//Routes
+app.use("/login", loginRouter);
 app.use("/new", newRouter);
 app.use("/", indexRouter);
 
