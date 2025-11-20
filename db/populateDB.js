@@ -9,6 +9,8 @@ const SQL = `
 CREATE TABLE IF NOT EXISTS messages (
   id INTEGER PRIMARY KEY GENERATED ALWAYS AS IDENTITY,
   username VARCHAR ( 255 ),
+  hash VARCHAR ( 255 ),
+  salt VARCHAR ( 255 ),
   text VARCHAR ( 255 ),
   added DATE
 );
